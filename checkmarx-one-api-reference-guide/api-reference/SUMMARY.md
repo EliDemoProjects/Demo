@@ -14,6 +14,42 @@
 
 ## REST API Reference Guide
 
-***
-
-* [docs](docs.md)
+* [Access Management (PHASE 1)](rest-api-reference-guide/access-management-phase-1/README.md)
+  * ```yaml
+    type: builtin:openapi
+    props:
+      models: true
+      downloadLink: true
+      grouping: by-tag
+    dependencies:
+      spec:
+        ref:
+          kind: openapi
+          spec: access-management-phase-1
+    ```
+* [AI Agents Coordinator](rest-api-reference-guide/ai-agents-coordinator/README.md)
+  * ```yaml
+    type: builtin:openapi
+    props:
+      models: true
+      downloadLink: true
+      grouping: by-operation
+    dependencies:
+      spec:
+        ref:
+          kind: openapi
+          spec: ai-agents-coordinator
+    ```
+* [AI Triage](rest-api-reference-guide/ai-triage/README.md)
+  * ```yaml
+    type: builtin:openapi
+    props:
+      models: true
+      downloadLink: true
+      grouping: by-operation
+    dependencies:
+      spec:
+        ref:
+          kind: openapi
+          spec: ai-triage
+    ```
