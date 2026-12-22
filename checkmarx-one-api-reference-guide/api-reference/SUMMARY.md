@@ -14,6 +14,8 @@
 
 ## REST API Reference Guide
 
+* [Assignments](rest-api-reference-guide/assignments.md)
+* [DELETE - Delete an Assignment](rest-api-reference-guide/assignments.md#delete)
 * [Access Management (PHASE 1)](rest-api-reference-guide/access-management-phase-1/README.md)
   * ```yaml
     type: builtin:openapi
