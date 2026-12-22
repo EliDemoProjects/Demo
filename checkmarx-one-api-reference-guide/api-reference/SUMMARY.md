@@ -20,9 +20,9 @@
   * ```yaml
     type: builtin:openapi
     props:
-      models: true
-      downloadLink: true
-      grouping: by-tag
+      models: false
+      downloadLink: false
+      grouping: by-operation
     dependencies:
       spec:
         ref:
