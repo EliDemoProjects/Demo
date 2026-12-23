@@ -30,3 +30,16 @@ collapsed: true
           kind: openapi
           spec: access-management-phase1-1
     ```
+* [AI Agents Coordinator](rest-api-reference-guide/ai-agents-coordinator/README.md)
+  * ```yaml
+    type: builtin:openapi
+    props:
+      models: false
+      downloadLink: false
+      grouping: by-operation
+    dependencies:
+      spec:
+        ref:
+          kind: openapi
+          spec: AIAgentsCoordinator
+    ```
